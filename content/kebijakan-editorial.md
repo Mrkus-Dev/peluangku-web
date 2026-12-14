@@ -2,6 +2,8 @@
 title = 'Kebijakan editorial'
 description = 'Standar penulisan, pemakaian AI, sumber informasi, koreksi, dan keterbukaan monetisasi PeluangKu.'
 +++
+**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [peluangku.web.id](https://peluangku.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+
 Kami mengutamakan panduan yang mudah dipahami, tidak melebih-lebihkan hasil, dan memberi tindakan yang bisa dicoba pembaca.
 
 ## Fakta dan sumber

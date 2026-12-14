@@ -2,6 +2,8 @@
 title = 'Kebijakan privasi'
 description = 'Penjelasan pencarian lokal, simpan bacaan, hosting, dan tautan eksternal pada PeluangKu.'
 +++
+**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [peluangku.web.id](https://peluangku.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+
 Berlaku untuk versi awal situs PeluangKu, 15 Desember 2026. Pengelola: Kusnadi Ya.
 
 ## Pencarian dan simpan bacaan
@@ -21,3 +23,7 @@ Situs versi ini tidak memasang AdSense, pelacak analitik tambahan, atau formulir
 Tautan luar memiliki kebijakan masing-masing. Laporan di GitHub dapat menampilkan informasi akun dan isi laporan kepada publik. Jangan mengirim data sensitif melalui laporan tersebut.
 
 Untuk pertanyaan tentang kebijakan ini, lihat [halaman kontak](/kontak/). PeluangKu tidak memiliki salinan terpusat simpanan bacaan lokal yang bisa dihapus oleh pengelola.
+
+## Preferensi dan riwayat bacaan
+
+Mode terang/gelap dan maksimal 30 alamat artikel terakhir disimpan menggunakan localStorage pada perangkat. Riwayat dipakai untuk fitur lanjut membaca, bukan analitik pengunjung, dan tidak dikirim ke pengelola. Hapus melalui [Riwayat Bacaan](/riwayat/) atau pengaturan data situs di browser. Tombol Salin Tautan memakai clipboard setelah ditekan; Cetak / PDF membuka dialog cetak browser. Tidak ada pengiriman otomatis ke media sosial.

@@ -1,9 +1,23 @@
 +++
-title = 'Kontak dan koreksi'
-description = 'Sampaikan masukan, tautan rusak, dan koreksi konten kepada pengelola PeluangKu.'
+title = "Kontak Kami dan Koreksi"
+description = "Hubungi Kusnadi Ya, pengelola PeluangKu, untuk koreksi dan kerja sama."
 +++
-Untuk masukan atau koreksi, buka [halaman Issues PeluangKu di GitHub](https://github.com/Mrkus-Dev/peluangku-web/issues). Pengiriman laporan melalui GitHub memerlukan akun GitHub. Laporan di sana bersifat publik.
+Pengelola dan penanggung jawab **PeluangKu**: **Kusnadi Ya**. Zona waktu layanan: WIB (UTC+7).
 
-Cantumkan alamat halaman, bagian yang perlu diperbaiki, alasan koreksi, dan sumber pembanding jika tersedia. Jangan menyertakan dokumen identitas, nomor rekening, password, OTP, atau data pribadi orang lain.
+## Kanal komunikasi
 
-Situs ini belum menyediakan layanan unggah berkas, formulir pribadi, atau kanal layanan pelanggan dengan waktu respons tertentu. Jangan mengirim dokumen pendaftaran melalui laporan publik.
+- **Laporan teknis dan koreksi publik:** [GitHub Issues PeluangKu](https://github.com/Mrkus-Dev/peluangku-web/issues)
+
+Ketersediaan serta waktu respons bergantung pada pengelola; belum ada janji waktu tanggapan tertentu. Situs tidak menyediakan dukungan telepon atau layanan darurat.
+
+## Cara mengirim koreksi
+
+Cantumkan judul dan tautan halaman, kutipan singkat bagian yang perlu diperbaiki, penjelasan, serta tautan sumber pembanding. Untuk tautan rusak, tuliskan alamat tujuan dan kapan kendala ditemukan.
+
+GitHub memerlukan akun dan laporan di sana **bersifat publik**. Jangan mengirim password, OTP, KTP, nomor rekening, CV lengkap, atau data pribadi orang lain. Untuk laporan keamanan, jelaskan dampaknya secara umum tanpa mempublikasikan rahasia atau data pribadi. Kanal laporan privat belum disediakan pada situs ini.
+
+## Kerja sama dan hak konten
+
+Sertakan nama pihak yang menghubungi, tujuan, tautan materi, dan bentuk kerja sama. Konten berbayar, afiliasi, atau sponsor hanya akan ditayangkan dengan penandaan yang jelas jika layanan tersebut diaktifkan. Untuk laporan hak cipta, jelaskan karya, bukti kepemilikan, dan URL terkait.
+
+Kami tidak menerima dokumen pendaftaran kerja, pendidikan, atau pembayaran melalui kanal koreksi. Diperbarui: **15 Desember 2026**.

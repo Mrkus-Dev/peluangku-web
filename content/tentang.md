@@ -1,21 +1,34 @@
 +++
-title = 'Tentang PeluangKu'
-description = 'Ruang belajar dan mencoba yang dikelola Kusnadi Ya untuk membantu pembaca memulai langkah praktis.'
+title = "Tentang Kami"
+description = "Mengenal PeluangKu, misi dan pengelolanya, Kusnadi Ya."
 +++
-PeluangKu adalah situs panduan berbahasa Indonesia tentang pendidikan, keterampilan, dan usaha kecil. Kami ingin membantu pembaca memahami pilihan, menyiapkan diri, dan mencoba langkah yang bisa dikerjakan dengan sumber daya yang tersedia.
+**PeluangKu** adalah publikasi independen berbahasa Indonesia yang membahas pendidikan, pembelajaran keterampilan, dan langkah awal usaha kecil. Kami membantu pembaca memahami topik, menemukan rujukan, dan mencoba langkah yang masuk akal dengan sumber daya yang tersedia.
 
-Situs ini dikelola **Kusnadi Ya**, pengembang independen dengan minat pada teknologi, otomasi, dan pembelajaran mandiri. Profil pengelola tersedia di [GitHub Mrkus-Dev](https://github.com/Mrkus-Dev).
+## Pengelola dan penanggung jawab
 
-## Apa yang kami terbitkan
+**Kusnadi Ya** adalah pengembang independen, pembangun otomasi AI, dan teknisi TI. Minat dan keterampilannya mencakup jaringan komputer, HTML, copywriting, SEO, otomasi, serta pengelolaan informasi digital. Ia juga memiliki pengalaman operasional logistik dan pemeriksaan data penerimaan barang.
 
-Versi awal PeluangKu berisi panduan praktis yang bisa dibaca gratis. Panduan membahas persiapan dan cara mengambil keputusan; situs belum menyajikan daftar program yang diperiksa secara langsung setiap saat.
+Pengalaman tersebut menjadi bekal untuk menyusun panduan yang dekat dengan kebutuhan belajar dan kerja. Isi situs tetap perlu dibaca sesuai konteks; pengalaman pribadi pengelola bukan pengganti ketentuan resmi lembaga atau perusahaan.
 
-PeluangKu terpisah dari MrKarir AI. Kedua situs dapat berbagi infrastruktur teknis, tetapi memiliki isi dan tujuan editorial masing-masing.
+Nama kreator yang digunakan: **M_rkus1**. Peran pengelola mencakup pengembangan situs, pengelolaan konten, serta penanganan masukan dan koreksi.
 
-## Cara kami bekerja
+## Misi kami
 
-Konten dapat disusun dengan bantuan AI dan ditinjau dalam proses penyusunan. Bantuan AI bukan bukti kebenaran. Informasi yang menyangkut persyaratan atau jadwal program harus dicocokkan dengan sumber resmi sebelum dipakai untuk mendaftar.
+- Menjelaskan informasi dengan bahasa yang mudah diikuti.
+- Menyediakan contoh dan latihan yang dapat dicoba tanpa mengarang pengalaman atau hasil.
+- Memisahkan panduan umum dari pengumuman program atau lowongan tertentu.
+- Menautkan sumber untuk membantu pembaca memeriksa informasi.
 
-Kami tidak mewakili lembaga pendidikan, pemberi beasiswa, atau penyelenggara usaha. Tidak ada jaminan penerimaan program atau hasil pendapatan.
+## Identitas dua publikasi
 
-Jika menemukan bagian yang perlu diperbaiki, gunakan halaman [Kontak dan koreksi](/kontak/).
+[MrKarir AI](https://mrkarirai.web.id/) berfokus pada persiapan dan keterampilan karier. [PeluangKu](https://peluangku.web.id/) membahas pendidikan, keterampilan, serta usaha kecil. Keduanya dikelola Kusnadi Ya dengan tujuan editorial dan isi yang berbeda.
+
+## Transparansi konten
+
+Konten dapat disusun dengan bantuan AI. Contoh, infografik, dan latihan bersifat edukatif; tanggal terbit tidak berarti semua program yang dirujuk sedang dibuka. Kami menerima laporan kesalahan melalui [Kontak](/kontak/) dan menjelaskan prosesnya dalam [Kebijakan Editorial](/kebijakan-editorial/).
+
+## Profil publik pengelola
+
+- [GitHub — Mrkus-Dev](https://github.com/Mrkus-Dev)
+
+Diperbarui: **15 Desember 2026**.
