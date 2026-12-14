@@ -1,0 +1,15 @@
+baseURL = 'https://peluangku.web.id/'
+locale = 'id-ID'
+defaultContentLanguage = 'id'
+title = 'PeluangKu'
+timeZone = 'Asia/Jakarta'
+enableRobotsTXT = true
+disableKinds = ['taxonomy', 'term']
+summaryLength = 24
+[params]
+  description = 'Panduan praktis untuk belajar, menyiapkan pendidikan, dan memulai usaha kecil. Mulai dari langkah yang bisa kamu lakukan hari ini.'
+  author = 'Kusnadi Ya'
+[outputs]
+  home = ['HTML', 'RSS', 'JSON']
+[markup.goldmark.renderer]
+  unsafe = false

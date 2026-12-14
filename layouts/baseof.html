@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ if .IsHome }}PeluangKu — Langkah kecil, peluang besar{{ else }}{{ .Title }} | PeluangKu{{ end }}</title>
+  <meta name="description" content="{{ .Description | default site.Params.description }}">
+  <meta name="theme-color" content="#123d32">
+  <meta property="og:title" content="{{ .Title | default site.Title }}">
+  <meta property="og:description" content="{{ .Description | default site.Params.description }}">
+  <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+  <meta property="og:url" content="{{ .Permalink }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="alternate" type="application/rss+xml" title="Panduan PeluangKu" href="/index.xml">
+  <script src="/assets/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#utama">Lewati ke isi</a>
+<header class="header"><div class="shell nav">
+  <a href="/" class="brand" aria-label="PeluangKu, beranda"><span class="brand-mark" aria-hidden="true">p<span>k</span></span>Peluang<span>Ku</span></a>
+  <nav aria-label="Navigasi utama"><a href="/#jelajah">Jelajahi</a><a href="/panduan/">Panduan</a><a href="/tentang/">Tentang</a></nav>
+  <a class="saved-link" href="/#jelajah" data-show-saved>Simpanan <span id="saved-count">0</span></a>
+</div></header>
+<main id="utama">{{ block "main" . }}{{ end }}</main>
+<footer><div class="shell footer-grid"><div><a class="brand" href="/">Peluang<span>Ku</span></a><p>Langkah kecil hari ini.<br>Lebih banyak pilihan esok hari.</p></div><div><strong>Mulai menjelajah</strong><a href="/pendidikan/">Pendidikan</a><a href="/keterampilan/">Keterampilan</a><a href="/usaha/">Usaha kecil</a></div><div><strong>Kenali PeluangKu</strong><a href="/tentang/">Tentang kami</a><a href="/kontak/">Kontak & koreksi</a><a href="/kebijakan-editorial/">Kebijakan editorial</a></div><div><strong>Informasi</strong><a href="/privasi/">Kebijakan privasi</a><a href="/ketentuan/">Ketentuan penggunaan</a><a href="/index.xml">RSS panduan</a></div></div><div class="shell footer-bottom"><span>© {{ now.Year }} PeluangKu · Dikelola Kusnadi Ya</span><span>Belajar. Mencoba. Bertumbuh.</span></div></footer>
+</body></html>
