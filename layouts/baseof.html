@@ -12,17 +12,17 @@
   <meta property="og:url" content="{{ .Permalink }}">
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/site.css?v=portal-20261215">
   <link rel="alternate" type="application/rss+xml" title="Panduan PeluangKu" href="/index.xml">
-  <script src="/assets/site.js" defer></script>
-</head>
+  <script src="/assets/site.js?v=portal-20261215" defer></script>
+<meta name="color-scheme" content="light dark"><script src="/assets/theme.js?v=portal-20261215"></script></head>
 <body>
 <a class="skip" href="#utama">Lewati ke isi</a>
 <header class="header"><div class="shell nav">
   <a href="/" class="brand" aria-label="PeluangKu, beranda"><span class="brand-mark" aria-hidden="true">p<span>k</span></span>Peluang<span>Ku</span></a>
   <nav aria-label="Navigasi utama"><a href="/#jelajah">Jelajahi</a><a href="/panduan/">Panduan</a><a href="/tentang/">Tentang</a></nav>
-  <a class="saved-link" href="/#jelajah" data-show-saved>Simpanan <span id="saved-count">0</span></a>
+  <button class="theme-toggle" type="button" data-theme-toggle aria-label="Ubah tema" hidden>Tema</button><a class="saved-link" href="/#jelajah" data-show-saved>Simpanan <span id="saved-count">0</span></a>
 </div></header>
-<main id="utama">{{ block "main" . }}{{ end }}</main>
-<footer><div class="shell footer-grid"><div><a class="brand" href="/">Peluang<span>Ku</span></a><p>Langkah kecil hari ini.<br>Lebih banyak pilihan esok hari.</p></div><div><strong>Mulai menjelajah</strong><a href="/pendidikan/">Pendidikan</a><a href="/keterampilan/">Keterampilan</a><a href="/usaha/">Usaha kecil</a></div><div><strong>Kenali PeluangKu</strong><a href="/tentang/">Tentang kami</a><a href="/kontak/">Kontak & koreksi</a><a href="/kebijakan-editorial/">Kebijakan editorial</a></div><div><strong>Informasi</strong><a href="/privasi/">Kebijakan privasi</a><a href="/disclaimer/">Disclaimer</a><a href="/ketentuan/">Ketentuan penggunaan</a><a href="/index.xml">RSS panduan</a></div></div><div class="shell footer-bottom"><span>© {{ now.Year }} PeluangKu · Dikelola Kusnadi Ya</span><span>Belajar. Mencoba. Bertumbuh.</span></div></footer>
+<nav class="topic-nav" aria-label="Kategori"><div class="shell"><a href="/panduan/">Semua panduan</a>{{ range site.Sections }}{{ if ne .Section "panduan" }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</div></nav><main id="utama">{{ block "main" . }}{{ end }}</main>
+<footer><div class="shell footer-grid"><div><a class="brand" href="/">Peluang<span>Ku</span></a><p>Langkah kecil hari ini.<br>Lebih banyak pilihan esok hari.</p></div><div><strong>Mulai menjelajah</strong><a href="/pendidikan/">Pendidikan</a><a href="/keterampilan/">Keterampilan</a><a href="/usaha/">Usaha kecil</a></div><div><strong>Kenali PeluangKu</strong><a href="/tentang/">Tentang kami</a><a href="/kontak/">Kontak & koreksi</a><a href="/kebijakan-editorial/">Kebijakan editorial</a></div><div><strong>Informasi</strong><a href="/privasi/">Kebijakan privasi</a><a href="/disclaimer/">Disclaimer</a><a href="/ketentuan/">Ketentuan penggunaan</a><a href="/riwayat/">Riwayat bacaan</a><a href="/redaksi/">Ruang redaksi</a><a href="/index.xml">RSS panduan</a></div></div><div class="shell footer-bottom"><span>© {{ now.Year }} PeluangKu · Dikelola Kusnadi Ya</span><span>Belajar. Mencoba. Bertumbuh.</span></div></footer>
 </body></html>

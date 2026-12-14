@@ -7,7 +7,7 @@ import json
 root = Path('public')
 required = ['index.html', '404.html', 'sitemap.xml', 'robots.txt', 'index.xml', 'index.json',
             '_headers', 'assets/site.css', 'assets/site.js', 'tentang/index.html',
-            'kontak/index.html', 'privasi/index.html', 'ketentuan/index.html']
+            'kontak/index.html', 'privasi/index.html', 'ketentuan/index.html', 'disclaimer/index.html', 'redaksi/index.html', 'riwayat/index.html', 'assets/theme.js']
 for name in required:
     assert (root / name).is_file(), f'Missing output: {name}'
 items = json.loads((root / 'index.json').read_text())
