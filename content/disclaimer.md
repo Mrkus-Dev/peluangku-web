@@ -2,7 +2,7 @@
 title = "Disclaimer"
 description = "Penjelasan batas informasi, contoh, tautan, dan hasil penggunaan PeluangKu."
 +++
-**PeluangKu** dikelola oleh **Kusnadi Ya**, pengembang independen. Publikasi ini menyediakan panduan edukasi umum tentang pendidikan, pembelajaran keterampilan, dan langkah awal usaha kecil.
+**PeluangKu** dikelola oleh **Kusnadi Ya**, pengembang independen di Ogan Komering Ilir, Sumatera Selatan. Publikasi ini menyediakan panduan edukasi umum tentang pendidikan, pembelajaran keterampilan, dan langkah awal usaha kecil.
 
 ## Informasi umum dan contoh
 

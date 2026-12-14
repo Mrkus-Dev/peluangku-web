@@ -2,7 +2,7 @@
 title = 'Kebijakan privasi'
 description = 'Penjelasan pencarian lokal, simpan bacaan, hosting, dan tautan eksternal pada PeluangKu.'
 +++
-**Pengelola dan penanggung jawab:** Kusnadi Ya. Situs: [peluangku.web.id](https://peluangku.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
+**Pengelola dan penanggung jawab:** Kusnadi Ya, Ogan Komering Ilir, Sumatera Selatan, Indonesia. Situs: [peluangku.web.id](https://peluangku.web.id/). Pertanyaan dan permintaan koreksi dapat disampaikan melalui [halaman kontak](/kontak/). Diperbarui: **15 Desember 2026**.
 
 Berlaku untuk versi awal situs PeluangKu, 15 Desember 2026. Pengelola: Kusnadi Ya.
 

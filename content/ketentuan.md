@@ -2,7 +2,7 @@
 title = "Ketentuan Penggunaan"
 description = "Ketentuan membaca dan menggunakan konten PeluangKu, dikelola Kusnadi Ya."
 +++
-Situs **peluangku.web.id (PeluangKu)** dikelola **Kusnadi Ya**, pengembang independen. Halaman ini menjelaskan penggunaan konten dan fitur situs. Berlaku sejak **15 Desember 2026**.
+Situs **peluangku.web.id (PeluangKu)** dikelola **Kusnadi Ya**, pengembang independen di Ogan Komering Ilir, Sumatera Selatan, Indonesia. Halaman ini menjelaskan penggunaan konten dan fitur situs. Berlaku sejak **15 Desember 2026**.
 
 ## Tujuan penggunaan
 
