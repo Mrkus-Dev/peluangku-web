@@ -7,6 +7,20 @@ categoryLabel = 'Usaha kecil'
 symbol = '+'
 image = "/images/uji-ide-usaha.svg"
 imageAlt = "Ringkasan langkah: Tentukan siapa yang ingin dibantu; Susun penawaran yang sempit; Nilai hasil dengan catatan"
+
+[photo]
+src = "/images/editorial/market-2.webp"
+alt = "Kegiatan jual beli di pasar tradisional"
+caption = "Kegiatan jual beli di pasar tradisional."
+file = "Pasar Tradisional.jpg"
+width = 840
+height = 560
+creator = "Agustinusraharjo"
+license = "CC BY-SA 4.0"
+licenseurl = "https://creativecommons.org/licenses/by-sa/4.0"
+source = "https://commons.wikimedia.org/wiki/File:Pasar_Tradisional.jpg"
+dateoriginal = "2016-03-22 18:13:30"
+modified = "Ukuran diubah dan disimpan sebagai WebP."
 +++
 Ide usaha bisa terdengar menarik sebelum bertemu kebutuhan pembeli. Percobaan kecil membantumu mengetahui bagian mana yang berguna dan bagian mana yang perlu diubah, tanpa langsung membeli banyak perlengkapan.
 

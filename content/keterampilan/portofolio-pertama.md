@@ -7,6 +7,20 @@ categoryLabel = 'Keterampilan'
 symbol = '{}'
 image = "/images/portofolio-pertama.svg"
 imageAlt = "Ringkasan langkah: Pilih masalah yang dekat; Jelaskan keputusan, bukan hanya alat; Buat mudah ditinjau"
+
+[photo]
+src = "/images/editorial/computer-3.webp"
+alt = "Layar komputer yang digunakan untuk belajar pemrograman"
+caption = "Layar komputer yang digunakan untuk belajar pemrograman."
+file = "Learning to Code.jpg"
+width = 840
+height = 560
+creator = "Preply.com Images"
+license = "CC BY 2.0"
+licenseurl = "https://creativecommons.org/licenses/by/2.0"
+source = "https://commons.wikimedia.org/wiki/File:Learning_to_Code.jpg"
+dateoriginal = "2021-11-08"
+modified = "Ukuran diubah dan disimpan sebagai WebP."
 +++
 Portofolio membantu orang memahami cara kamu bekerja. Kamu tidak harus menunggu klien pertama untuk membuatnya. Proyek latihan juga bisa berguna, selama diberi label yang jujur dan menjelaskan kemampuan yang benar-benar kamu gunakan.
 

@@ -12,8 +12,16 @@ required = ['index.html', '404.html', 'sitemap.xml', 'robots.txt', 'index.xml', 
 for name in required:
     assert (root / name).is_file(), f'Missing output: {name}'
 items = json.loads((root / 'index.json').read_text())
-assert len(items) >= 6
+assert len(items) >= 100, f"Expected at least 100 guides, got {len(items)}"
 assert len({x['url'] for x in items}) == len(items)
+assert len({x['title'] for x in items}) == len(items)
+for item in items:
+    assert item['image'].startswith('/images/')
+    assert (root / item['image'].lstrip('/')).is_file(), item['image']
+    page = (root / item['url'].strip('/') / 'index.html').read_text(encoding='utf-8')
+    assert 'Sumber foto' in page, item['url']
+    if item['image'].endswith('.webp'):
+        assert 'Rujukan' in page and 'Coba sekarang' in page, item['url']
 
 class Links(HTMLParser):
     def __init__(self):
