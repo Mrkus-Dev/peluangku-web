@@ -21,3 +21,7 @@ Untuk koreksi, pengelola memeriksa laporan, membandingkan sumber, lalu memperbar
 ## Iklan dan kerja sama
 
 Versi awal ini belum memasang iklan atau afiliasi. Jika ditambahkan, konten bersponsor dan tautan afiliasi harus diberi label. Iklan tidak boleh disamarkan menjadi tombol pendaftaran atau sumber resmi.
+
+## Foto dan ilustrasi
+
+Foto editorial menggambarkan topik sebagai ilustrasi. Kredit menunjuk ke halaman foto asli dan lisensinya. Infografik panduan menjelaskan langkah latihan.

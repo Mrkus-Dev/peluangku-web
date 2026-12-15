@@ -7,6 +7,20 @@ categoryLabel = 'Keterampilan'
 symbol = '30'
 image = "/images/rencana-belajar-30-hari.svg"
 imageAlt = "Ringkasan langkah: Tentukan hasil yang cukup kecil; Minggu pertama: pahami dasar; Minggu keempat: perbaiki dan jelaskan"
+
+[photo]
+src = "/images/editorial/computer-3.webp"
+alt = "Layar komputer yang digunakan untuk belajar pemrograman"
+caption = "Layar komputer yang digunakan untuk belajar pemrograman."
+file = "Learning to Code.jpg"
+width = 840
+height = 560
+creator = "Preply.com Images"
+license = "CC BY 2.0"
+licenseurl = "https://creativecommons.org/licenses/by/2.0"
+source = "https://commons.wikimedia.org/wiki/File:Learning_to_Code.jpg"
+dateoriginal = "2021-11-08"
+modified = "Ukuran diubah dan disimpan sebagai WebP."
 +++
 Daftar materi yang panjang bisa terasa seperti kemajuan, padahal latihan belum dimulai. Rencana belajar yang berguna membantu kamu memilih tindakan kecil dan menghasilkan bukti bahwa kemampuanmu bertambah.
 

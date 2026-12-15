@@ -7,6 +7,20 @@ categoryLabel = 'Usaha kecil'
 symbol = '='
 image = "/images/catatan-usaha-sederhana.svg"
 imageAlt = "Ringkasan langkah: Mulai dengan transaksi yang benar-benar terjadi; Bedakan kategori pengeluaran; Gunakan catatan untuk satu keputusan"
+
+[photo]
+src = "/images/editorial/market-3.webp"
+alt = "Pedagang berjualan di pasar tradisional Indonesia"
+caption = "Pedagang berjualan di pasar tradisional Indonesia."
+file = "Potret Pedagang di Pasar Tradisional.jpg"
+width = 840
+height = 560
+creator = "Dhita Gustiani"
+license = "CC BY-SA 4.0"
+licenseurl = "https://creativecommons.org/licenses/by-sa/4.0"
+source = "https://commons.wikimedia.org/wiki/File:Potret_Pedagang_di_Pasar_Tradisional.jpg"
+dateoriginal = "2015-08-16 09:20:49"
+modified = "Ukuran diubah dan disimpan sebagai WebP."
 +++
 Uang yang masuk dari pelanggan belum semuanya menjadi laba. Ada bahan, ongkos kirim, biaya platform, perlengkapan, dan waktu kerja yang perlu diperhatikan. Catatan sederhana membantu kamu melihat aliran uang sebelum mengambil keputusan usaha.
 

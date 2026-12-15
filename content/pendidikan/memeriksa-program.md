@@ -7,6 +7,20 @@ categoryLabel = 'Pendidikan'
 symbol = '✓'
 image = "/images/memeriksa-program.svg"
 imageAlt = "Ringkasan langkah: Temukan sumber pertama; Bedakan manfaat dan pengecualian; Simpan catatan pemeriksaan"
+
+[photo]
+src = "/images/editorial/library-2.webp"
+alt = "Pelataran Perpustakaan Nasional Republik Indonesia"
+caption = "Pelataran Perpustakaan Nasional Republik Indonesia."
+file = "Pelataran Perpustakaan Nasional Republik Indonesia (2022).jpg"
+width = 510
+height = 680
+creator = "Medelam"
+license = "CC BY-SA 4.0"
+licenseurl = "https://creativecommons.org/licenses/by-sa/4.0"
+source = "https://commons.wikimedia.org/wiki/File:Pelataran_Perpustakaan_Nasional_Republik_Indonesia_(2022).jpg"
+dateoriginal = "2022-09-24 15:00:48"
+modified = "Ukuran diubah dan disimpan sebagai WebP."
 +++
 Poster yang rapi dan banyak dibagikan belum cukup untuk membuktikan sebuah program resmi. Sebelum mengisi formulir, luangkan waktu untuk mencocokkan informasi di poster dengan pengumuman penyelenggara.
 
