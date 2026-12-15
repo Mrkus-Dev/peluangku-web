@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Pendidikan'
 symbol = '✳'
+image = "/images/persiapan-beasiswa.svg"
+imageAlt = "Ringkasan langkah: Mulai dengan daftar, bukan banyak unduhan; Susun arsip yang mudah dipakai; Buat jadwal mundur dari tenggat"
 +++
 Persiapan beasiswa sering tertunda karena belum ada program yang terasa cocok. Padahal sebagian pekerjaan awal bisa dilakukan tanpa menunggu pengumuman: merapikan dokumen, menulis pengalaman, dan memahami kebutuhan belajar sendiri.
 

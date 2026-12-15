@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Pendidikan'
 symbol = '✓'
+image = "/images/memeriksa-program.svg"
+imageAlt = "Ringkasan langkah: Temukan sumber pertama; Bedakan manfaat dan pengecualian; Simpan catatan pemeriksaan"
 +++
 Poster yang rapi dan banyak dibagikan belum cukup untuk membuktikan sebuah program resmi. Sebelum mengisi formulir, luangkan waktu untuk mencocokkan informasi di poster dengan pengumuman penyelenggara.
 

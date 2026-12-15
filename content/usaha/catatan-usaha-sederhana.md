@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Usaha kecil'
 symbol = '='
+image = "/images/catatan-usaha-sederhana.svg"
+imageAlt = "Ringkasan langkah: Mulai dengan transaksi yang benar-benar terjadi; Bedakan kategori pengeluaran; Gunakan catatan untuk satu keputusan"
 +++
 Uang yang masuk dari pelanggan belum semuanya menjadi laba. Ada bahan, ongkos kirim, biaya platform, perlengkapan, dan waktu kerja yang perlu diperhatikan. Catatan sederhana membantu kamu melihat aliran uang sebelum mengambil keputusan usaha.
 

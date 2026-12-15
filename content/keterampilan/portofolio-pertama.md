@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Keterampilan'
 symbol = '{}'
+image = "/images/portofolio-pertama.svg"
+imageAlt = "Ringkasan langkah: Pilih masalah yang dekat; Jelaskan keputusan, bukan hanya alat; Buat mudah ditinjau"
 +++
 Portofolio membantu orang memahami cara kamu bekerja. Kamu tidak harus menunggu klien pertama untuk membuatnya. Proyek latihan juga bisa berguna, selama diberi label yang jujur dan menjelaskan kemampuan yang benar-benar kamu gunakan.
 

@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Usaha kecil'
 symbol = '+'
+image = "/images/uji-ide-usaha.svg"
+imageAlt = "Ringkasan langkah: Tentukan siapa yang ingin dibantu; Susun penawaran yang sempit; Nilai hasil dengan catatan"
 +++
 Ide usaha bisa terdengar menarik sebelum bertemu kebutuhan pembeli. Percobaan kecil membantumu mengetahui bagian mana yang berguna dan bagian mana yang perlu diubah, tanpa langsung membeli banyak perlengkapan.
 

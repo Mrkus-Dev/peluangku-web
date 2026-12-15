@@ -5,6 +5,8 @@ date = 2026-12-15T00:00:00+07:00
 guide = true
 categoryLabel = 'Keterampilan'
 symbol = '30'
+image = "/images/rencana-belajar-30-hari.svg"
+imageAlt = "Ringkasan langkah: Tentukan hasil yang cukup kecil; Minggu pertama: pahami dasar; Minggu keempat: perbaiki dan jelaskan"
 +++
 Daftar materi yang panjang bisa terasa seperti kemajuan, padahal latihan belum dimulai. Rencana belajar yang berguna membantu kamu memilih tindakan kecil dan menghasilkan bukti bahwa kemampuanmu bertambah.
 
