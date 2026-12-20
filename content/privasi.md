@@ -16,7 +16,7 @@ Data ini tidak disinkronkan antarperangkat dan tidak dikirim ke pengelola oleh f
 
 Situs disajikan melalui Cloudflare. Permintaan web dapat melibatkan alamat IP, informasi browser, serta catatan teknis yang diperlukan penyedia hosting untuk pengiriman konten dan keamanan. Ini berbeda dari fitur pencarian yang berjalan lokal. Baca [Kebijakan Privasi Cloudflare](https://www.cloudflare.com/privacypolicy/) untuk penjelasan penyedia.
 
-Situs versi ini tidak memasang AdSense, pelacak analitik tambahan, atau formulir unggah dokumen. Kebijakan ini harus diperbarui sebelum layanan baru yang mengubah pemrosesan data diaktifkan.
+Situs menggunakan tag verifikasi penerbit dan berkas ads.txt untuk pemeriksaan Google AdSense. Keduanya tidak memuat skrip iklan di browser. Saat ini situs tidak menayangkan iklan Google atau memasang pelacak analitik tambahan. Kebijakan ini akan diperbarui sebelum pemrosesan data untuk iklan diaktifkan.
 
 ## Tautan dan laporan publik
 

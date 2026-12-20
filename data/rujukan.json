@@ -35,9 +35,9 @@
   "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
  },
  "/usaha/cek-mdr-qris-merchant/": {
-  "label": "Bank Indonesia · Informasi QRIS",
-  "link": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
-  "note": "Periksa kembali kategori dan ketentuan pada kanal resmi sebelum memakai contoh hitungan."
+  "label": "BCA · Layanan QRIS bagi pelaku usaha",
+  "link": "https://www.bca.co.id/id/bisnis/produk/penerimaan-bisnis/qris-bisnis",
+  "note": "Contoh layanan dari satu penyedia. Periksa ketentuan Bank Indonesia dan penyedia yang kamu gunakan."
  },
  "/usaha/hpp-produk-satuan/": {
   "label": "Business.gov.au · Pencatatan transaksi",
@@ -70,9 +70,9 @@
   "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
  },
  "/usaha/rekonsiliasi-pembayaran-qris/": {
-  "label": "Bank Indonesia · Informasi QRIS",
-  "link": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
-  "note": "Periksa kembali kategori dan ketentuan pada kanal resmi sebelum memakai contoh hitungan."
+  "label": "BCA · Layanan QRIS bagi pelaku usaha",
+  "link": "https://www.bca.co.id/id/bisnis/produk/penerimaan-bisnis/qris-bisnis",
+  "note": "Contoh layanan dari satu penyedia. Periksa ketentuan Bank Indonesia dan penyedia yang kamu gunakan."
  },
  "/usaha/tutup-buku-minggu/": {
   "label": "Business.gov.au · Pencatatan transaksi",

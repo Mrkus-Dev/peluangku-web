@@ -33,4 +33,4 @@ Revisi satu halaman katalog. Minta calon pembeli menjelaskan isi paket dan ukura
 
 ## Rujukan
 
-- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography?section=Android)
+- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography)

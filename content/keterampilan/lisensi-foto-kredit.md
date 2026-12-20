@@ -33,4 +33,4 @@ Pilih satu foto berlisensi CC BY atau CC BY-SA. Buat satu keterangan kredit yang
 
 ## Rujukan
 
-- [Creative Commons, praktik atribusi](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution)
+- [Creative Commons, praktik atribusi](https://wiki.creativecommons.org/Best_practices_for_attribution)

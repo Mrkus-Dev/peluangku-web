@@ -21,7 +21,7 @@
 {{ $data := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "mainEntityOfPage" .Permalink "inLanguage" "id-ID" "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" $org "publisher" $org "image" (slice (.Params.image | absURL)) "articleSection" .Params.categoryLabel }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{ end }}
-</head>
+{{ if in (slice "https://mrkarirai.web.id/" "https://peluangku.web.id/") site.Home.Permalink }}<meta name="google-adsense-account" content="ca-pub-8443638076744597">{{ end }}</head>
 <body>
 <a class="skip" href="#utama">Lewati ke isi</a>
 <header class="header"><div class="shell nav">

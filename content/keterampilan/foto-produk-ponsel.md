@@ -33,4 +33,4 @@ Ambil tiga foto barang yang sama dari jarak dan sudut berbeda. Pilih dua foto ya
 
 ## Rujukan
 
-- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography?section=Android)
+- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography)

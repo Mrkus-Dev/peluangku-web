@@ -33,4 +33,4 @@ Foto tiga varian menggunakan satu pengaturan, lalu susun berdampingan. Cari beda
 
 ## Rujukan
 
-- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography?section=Android)
+- [Shopify, panduan fotografi produk](https://help.shopify.com/en/manual/products/product-media/product-photography)
