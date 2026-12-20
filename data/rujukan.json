@@ -1,0 +1,87 @@
+{
+ "/keterampilan/portofolio-pertama/": {
+  "label": "GitHub Docs · Menjelaskan proyek melalui README",
+  "link": "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+  "note": "Lihat bagian tentang tujuan proyek dan petunjuk untuk pembaca pertama."
+ },
+ "/keterampilan/rencana-belajar-30-hari/": {
+  "label": "The Learning Scientists · Strategi belajar",
+  "link": "https://www.learningscientists.org/downloadable-materials",
+  "note": "Pilih satu strategi dan uji kembali pemahamanmu setelah jeda."
+ },
+ "/pendidikan/cek-pelatihan-skillhub/": {
+  "label": "NACE · Kompetensi kesiapan kerja",
+  "link": "https://www.naceweb.org/career-readiness/competencies/career-readiness-defined",
+  "note": "Gunakan kerangka kompetensi ini untuk memilih perilaku yang ingin kamu latih."
+ },
+ "/pendidikan/memeriksa-program/": {
+  "label": "LPDP · Kebijakan umum beasiswa",
+  "link": "https://lpdp.kemenkeu.go.id/beasiswa/kebijakan-umum/",
+  "note": "Contoh dari satu penyelenggara. Periksa panduan program dan periode yang kamu tuju."
+ },
+ "/pendidikan/persiapan-beasiswa/": {
+  "label": "LPDP · Kebijakan umum beasiswa",
+  "link": "https://lpdp.kemenkeu.go.id/beasiswa/kebijakan-umum/",
+  "note": "Contoh dari satu penyelenggara. Periksa panduan program dan periode yang kamu tuju."
+ },
+ "/usaha/arus-kas-tiga-minggu/": {
+  "label": "Business.gov.au · Mengelola arus kas",
+  "link": "https://business.gov.au/guide/guide-to-managing-cash-flow",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/catatan-usaha-sederhana/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/cek-mdr-qris-merchant/": {
+  "label": "Bank Indonesia · Informasi QRIS",
+  "link": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
+  "note": "Periksa kembali kategori dan ketentuan pada kanal resmi sebelum memakai contoh hitungan."
+ },
+ "/usaha/hpp-produk-satuan/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/invoice-usaha-jasa/": {
+  "label": "Business.gov.au · Menyusun invoice",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/how-to-invoice",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/jurnal-retur-usaha/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/papan-metrik-toko-kecil/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/periksa-stok-fisik/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/pisah-catatan-usaha-pribadi/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/rekonsiliasi-pembayaran-qris/": {
+  "label": "Bank Indonesia · Informasi QRIS",
+  "link": "https://www.bi.go.id/id/fungsi-utama/sistem-pembayaran/ritel/kanal-layanan/QRIS/default.aspx",
+  "note": "Periksa kembali kategori dan ketentuan pada kanal resmi sebelum memakai contoh hitungan."
+ },
+ "/usaha/tutup-buku-minggu/": {
+  "label": "Business.gov.au · Pencatatan transaksi",
+  "link": "https://business.gov.au/finance/payments-and-invoicing/record-keeping",
+  "note": "Bacaan tambahan dari luar Indonesia. Sesuaikan contoh dengan konteks setempat."
+ },
+ "/usaha/uji-ide-usaha/": {
+  "label": "Shopify · Pengujian ide produk",
+  "link": "https://www.shopify.com/blog/market-validation",
+  "note": "Bandingkan cara mengumpulkan tanggapan calon pembeli dengan rancangan ujimu."
+ }
+}
