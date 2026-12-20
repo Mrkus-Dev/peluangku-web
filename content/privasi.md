@@ -16,7 +16,13 @@ Data ini tidak disinkronkan antarperangkat dan tidak dikirim ke pengelola oleh f
 
 Situs disajikan melalui Cloudflare. Permintaan web dapat melibatkan alamat IP, informasi browser, serta catatan teknis yang diperlukan penyedia hosting untuk pengiriman konten dan keamanan. Ini berbeda dari fitur pencarian yang berjalan lokal. Baca [Kebijakan Privasi Cloudflare](https://www.cloudflare.com/privacypolicy/) untuk penjelasan penyedia.
 
-Situs menggunakan tag verifikasi penerbit dan berkas ads.txt untuk pemeriksaan Google AdSense. Keduanya tidak memuat skrip iklan di browser. Saat ini situs tidak menayangkan iklan Google atau memasang pelacak analitik tambahan. Kebijakan ini akan diperbarui sebelum pemrosesan data untuk iklan diaktifkan.
+## Pilihan iklan Google
+
+Pada halaman artikel, pengunjung yang terdeteksi berada di Indonesia dapat mengizinkan atau menolak iklan. Jika kamu belum memilih atau menolak, kami tidak memuat skrip iklan. Kamu tetap bisa membaca artikel. Pilihan disimpan dalam cookie khusus situs selama 90 hari. Kamu dapat mengubahnya di bagian **Pilihan iklan** di akhir artikel atau menghapus cookie melalui pengaturan browser.
+
+Jika kamu mengizinkan, Google dan partner iklannya dapat menggunakan cookie, alamat IP, data perangkat dan aktivitas di situs ini serta situs lain untuk memilih, menayangkan, mempersonalisasi, dan mengukur iklan. Menarik izin menghentikan pemuatan skrip pada kunjungan berikutnya dan memuat ulang halaman. Cookie pihak ketiga yang sudah ada dapat dihapus melalui browser.
+
+Pelajari [penggunaan data oleh Google](https://policies.google.com/technologies/partner-sites?hl=id), [partner iklan Google](https://support.google.com/adsense/answer/9012903?hl=id), dan [pengaturan personalisasi iklan](https://myadcenter.google.com/).
 
 ## Tautan dan laporan publik
 
