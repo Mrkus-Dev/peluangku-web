@@ -33,4 +33,4 @@ Pilih dua sumber resmi. Minta bantuan untuk menyusun tiga subjudul, lalu cocokka
 
 ## Rujukan
 
-- [UNESCO, panduan AI generatif untuk pendidikan dan riset](https://www.iicba.unesco.org/en/africa-education-knowledge-platform/guidance-generative-ai-education-and-research)
+- [UNESCO, panduan AI generatif untuk pendidikan dan riset](https://unesdoc.unesco.org/ark:/48223/pf0000386693)

@@ -33,4 +33,4 @@ Ambil satu paragraf latihan dan tandai tiga klaim yang bisa diuji. Tulis ulang b
 
 ## Rujukan
 
-- [UNESCO, panduan AI generatif untuk pendidikan dan riset](https://www.iicba.unesco.org/en/africa-education-knowledge-platform/guidance-generative-ai-education-and-research)
+- [UNESCO, panduan AI generatif untuk pendidikan dan riset](https://unesdoc.unesco.org/ark:/48223/pf0000386693)

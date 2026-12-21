@@ -33,4 +33,4 @@ Tutup minggu latihan dengan lima transaksi dan satu retur. Tandai transaksi yang
 
 ## Rujukan
 
-- [Bank Indonesia, Sistem Informasi Aplikasi Pencatatan Informasi Keuangan](https://bicara131.bi.go.id/knowledgebase/article/KA-01185/en-us)
+- [Disperinkop UKM Kulon Progo, penggunaan SIAPIK untuk pencatatan usaha](https://diskopukm.kulonprogokab.go.id/publikasi/detail/digitalisasi-keuangan-umkm-konsultan-plut-kulon-progo-dampingi-pelatihan-aplikasi-siapik)
