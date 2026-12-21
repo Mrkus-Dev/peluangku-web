@@ -8,18 +8,19 @@
   "image": "/images/editorial/bju-persiapan-20261221.webp",
   "imageAlt": "Ilustrasi editorial dengan tiga langkah: baca pengumuman, rapikan berkas, pantau jadwal",
   "photo": {
-    "src": "/images/editorial/library-3.webp",
-    "alt": "Lobi Perpustakaan Nasional Republik Indonesia",
-    "caption": "Lobi Perpustakaan Nasional Republik Indonesia.",
-    "file": "Main Lobby at National Library of The Repubilc Indonesia.jpg",
-    "width": 840,
-    "height": 475,
-    "creator": "Esther Rossini",
-    "license": "CC BY-SA 4.0",
-    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "source": "https://commons.wikimedia.org/wiki/File:Main_Lobby_at_National_Library_of_The_Repubilc_Indonesia.jpg",
-    "dateoriginal": "2025-11-08 14:02:11",
-    "modified": "Ukuran diubah dan disimpan sebagai WebP."
+    "src": "/images/editorial/bju-persiapan-20261221.webp",
+    "alt": "Ilustrasi editorial dengan tiga langkah: baca pengumuman, rapikan berkas, pantau jadwal",
+    "caption": "Ilustrasi editorial orisinal untuk panduan ini, bukan foto kejadian.",
+    "file": "bju-persiapan-20261221.webp",
+    "width": 1200,
+    "height": 630,
+    "creator": "Redaksi PeluangKu (dibantu AI)",
+    "license": "Ketentuan penggunaan situs",
+    "licenseurl": "/ketentuan/",
+    "source": "/images/editorial/bju-persiapan-20261221.webp",
+    "dateoriginal": "2026-12-21",
+    "modified": "Dibuat khusus untuk artikel ini.",
+    "kind": "illustration"
   },
   "source_url": "https://lpdp.kemenkeu.go.id/informasi/berita/lpdp-asistensi-pemprov-dki-jakarta-siapkan-beasiswa-jakarta-unggul-2027/",
   "source_checked_at": "2026-12-21",
@@ -52,4 +53,4 @@ Bandingkan catatan ini dengan [panduan membandingkan dua beasiswa](/pendidikan/b
 
 - [Publikasi resmi LPDP mengenai asistensi Beasiswa Jakarta Unggul, 16 Desember 2026](https://lpdp.kemenkeu.go.id/informasi/berita/lpdp-asistensi-pemprov-dki-jakarta-siapkan-beasiswa-jakarta-unggul-2027/).
 
-Ilustrasi sampul dibuat khusus untuk panduan ini. Foto perpustakaan hanya memberi konteks pendidikan, bukan dokumentasi program BJU.
+Ilustrasi sampul dibuat khusus untuk panduan ini dan tidak menggambarkan peristiwa atau dokumen resmi.
