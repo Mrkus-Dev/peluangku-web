@@ -10,7 +10,7 @@
   <meta property="og:description" content="{{ .Description | default site.Params.description }}">
   <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
   <meta property="og:url" content="{{ .Permalink }}">
-  {{ with .Params.image }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
+  {{ with (partial "get-photo.html" .).src }}<meta property="og:image" content="{{ . | absURL }}">{{ end }}
   <link rel="canonical" href="{{ .Permalink }}">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/site.css?v=repair-20261215">
@@ -18,7 +18,7 @@
   <script src="/assets/site.js?v=repair-20261215" defer></script>
 <meta name="color-scheme" content="light dark"><script src="/assets/theme.js?v=repair-20261215"></script>{{ if .Params.noindex }}<meta name="robots" content="noindex,follow">{{ end }}{{ if .Params.guide }}
 {{ $org := dict "@type" "Organization" "name" site.Title "url" site.Home.Permalink }}
-{{ $data := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "mainEntityOfPage" .Permalink "inLanguage" "id-ID" "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" $org "publisher" $org "image" (slice (.Params.image | absURL)) "articleSection" .Params.categoryLabel }}
+{{ $data := dict "@context" "https://schema.org" "@type" "Article" "headline" .Title "description" .Description "mainEntityOfPage" .Permalink "inLanguage" "id-ID" "datePublished" (.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" (.Lastmod.Format "2006-01-02T15:04:05Z07:00") "author" $org "publisher" $org "image" (slice ((partial "get-photo.html" .).src | absURL)) "articleSection" .Params.categoryLabel }}
 <script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
 {{ end }}
 {{ if in (slice "https://mrkarirai.web.id/" "https://peluangku.web.id/") site.Home.Permalink }}<meta name="google-adsense-account" content="ca-pub-8443638076744597">{{ end }}</head>

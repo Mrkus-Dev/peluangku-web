@@ -5,26 +5,26 @@
   "guide": true,
   "assisted": true,
   "categoryLabel": "Pendidikan",
-  "image": "/images/editorial/bju-persiapan-20261221.webp",
-  "imageAlt": "Ilustrasi editorial dengan tiga langkah: baca pengumuman, rapikan berkas, pantau jadwal",
+  "image": "/images/editorial/ruang-baca-perpusnas.jpg",
+  "imageAlt": "Deretan rak buku di ruang baca Perpustakaan Nasional",
   "photo": {
-    "src": "/images/editorial/bju-persiapan-20261221.webp",
-    "alt": "Ilustrasi editorial dengan tiga langkah: baca pengumuman, rapikan berkas, pantau jadwal",
-    "caption": "Ilustrasi editorial orisinal untuk panduan ini, bukan foto kejadian.",
-    "file": "bju-persiapan-20261221.webp",
-    "width": 1200,
-    "height": 630,
-    "creator": "Redaksi PeluangKu (dibantu AI)",
-    "license": "Ketentuan penggunaan situs",
-    "licenseurl": "/ketentuan/",
-    "source": "/images/editorial/bju-persiapan-20261221.webp",
-    "dateoriginal": "2026-12-21",
-    "modified": "Dibuat khusus untuk artikel ini.",
-    "kind": "illustration"
+    "src": "/images/editorial/ruang-baca-perpusnas.jpg",
+    "alt": "Deretan rak buku di ruang baca Perpustakaan Nasional",
+    "caption": "Ruang baca Perpustakaan Nasional di Jakarta, 2018.",
+    "modified": "Versi Wikimedia Commons.",
+    "file": "Reading_section_in_the_National_Library_of_Indonesia.jpg",
+    "width": 960,
+    "height": 776,
+    "creator": "Davidelit",
+    "source": "https://commons.wikimedia.org/wiki/File%3AReading_section_in_the_National_Library_of_Indonesia.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseurl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "dateoriginal": "30 January 2018",
+    "kind": "photo"
   },
   "source_url": "https://lpdp.kemenkeu.go.id/informasi/berita/lpdp-asistensi-pemprov-dki-jakarta-siapkan-beasiswa-jakarta-unggul-2027/",
   "source_checked_at": "2026-12-21",
-  "editorial": "Panduan orisinal redaksi dengan bantuan AI; rujukan primer dan ilustrasi editorial."
+  "editorial": "Panduan redaksi dengan bantuan AI dan rujukan primer. Foto arsip disertai kredit."
 }
 
 Rencana Beasiswa Jakarta Unggul (BJU) memberi calon mahasiswa satu pilihan pendanaan pendidikan yang layak dipantau. Dalam publikasi 16 Desember 2026, LPDP menjelaskan bahwa lembaganya akan mendampingi Pemprov DKI Jakarta dalam mempersiapkan pengelolaan program tersebut.
@@ -52,5 +52,3 @@ Bandingkan catatan ini dengan [panduan membandingkan dua beasiswa](/pendidikan/b
 ## Rujukan
 
 - [Publikasi resmi LPDP mengenai asistensi Beasiswa Jakarta Unggul, 16 Desember 2026](https://lpdp.kemenkeu.go.id/informasi/berita/lpdp-asistensi-pemprov-dki-jakarta-siapkan-beasiswa-jakarta-unggul-2027/).
-
-Ilustrasi sampul dibuat khusus untuk panduan ini dan tidak menggambarkan peristiwa atau dokumen resmi.
