@@ -93,6 +93,7 @@ Jika sekolah belum dapat menunjukkan data final, tandai statusnya sebagai **belu
 ## Rujukan
 
 - [Jadwal penting SNPMB 2027](https://snpmb.id/jadwal-penting) — pengumuman kuota, masa sanggah, registrasi akun, PDSS, pendaftaran SNBP, dan jam mulai/berakhir kegiatan.
+- [Lookup kuota sekolah SNBP](https://snpmb.id/snbp/kuota-sekolah) — formulir resmi untuk mencari berdasarkan wilayah atau NPSN; hasil sekolah tertentu tetap harus diperiksa dan tidak ditafsirkan sebagai jaminan eligible atau lulus.
 - [SNPMB 2027 resmi diluncurkan](https://snpmb.id/blog/snpmb-2027-resmi-diluncurkan-ini-sejumlah-perubahannya) — perubahan kuota sekolah, syarat nilai TKA lengkap, dan cara hybrid PDSS.
 - [Informasi SNPMB 2027, PDF halaman 7](https://files.snpmb.id/web2027/Informasi%20SNPMB%202027.pdf#page=7) — ketentuan sekolah, pemeringkatan oleh sekolah, dan tanggung jawab data siswa eligible.
 - [Helpdesk SNPMB](https://halo.snpmb.id/) — kanal pertanyaan layanan resmi.
